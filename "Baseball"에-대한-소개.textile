@@ -1,0 +1,10 @@
+MLB 선수들의 기록으로 생각나는 대로 조사하기
+1. 작년 2018년 시즌에 대해, 타자:
+- 시즌동안 슬럼프 기간의 통계
+-> 슬럼프의 정의: 무안타 경기가 4경기 이상 진행됐을 때라고 일단 가정. (볼넷, 타점, 득점은? 우선 단순하게 하자)
+-> 일년동안 슬럼프가 몇 번 있었는지/ 몇 경기동안 지속됐는지/ 슬럼프를 벗어난 후 다음 슬럼프 전까지 경기수 및 그 기간 타율(타점,OPS)
+
+@ 슬럼프라는 것을 통계적으로 정의한 문서, 논문이 있을 것 같다.
+- 구글 검색어 중 "mlb players in slumps"라는 게 존재.
+- 그 검색 결과 중 https://www.thescore.com/mlb/news/1528252 페이지에 "명예의 전당"급 선수들의 슬럼프에 대해 언급되어 있는데 다음과 같은 대목이 있다 (2018 시즌 중 기사이긴 하지만):
+"Trout has gone hitless across his last 19 at-bats, which has never before occurred during his eight years in the majors."
