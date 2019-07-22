@@ -10,3 +10,8 @@ MLB 선수들의 기록에 생각나는 대로 조사하기
 - 구글 검색어 중 "mlb players in slumps"라는 게 존재.
 - 그 검색 결과 중 https://www.thescore.com/mlb/news/1528252 페이지에 "명예의 전당"급 선수들의 슬럼프에 대해 언급되어 있는데 다음과 같은 대목이 있다 (2018 시즌 중 기사이긴 하지만):
 "Trout has gone hitless across his last 19 at-bats, which has never before occurred during his eight years in the majors."
+
+@ 참고 페이지
+https://github.com/panzarino/mlbgame
+https://www.reddit.com/r/baseball/comments/bjovz3/new_python_wrapper_for_mlb_stats_api/
+https://libraries.io/pypi/pybaseball
